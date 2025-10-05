@@ -1,0 +1,43 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build Debug",
+			"command": "dotnet",
+			"type": "process",
+			"args": [
+				"build",
+				"${workspaceFolder}/SlotConfigurationCartridge.csproj",
+				"--configuration",
+				"Debug"
+			],
+			"group": "build",
+
+			"problemMatcher": "$msCompile"
+		},
+		{
+			"label": "build Release",
+			"command": "dotnet",
+			"type": "process",
+			"args": [
+				"build",
+				"${workspaceFolder}/SlotConfigurationCartridge.csproj",
+				"--configuration",
+				"Release"
+			],
+			"group": "build",
+			"problemMatcher": "$msCompile"
+		},
+		{
+			"label": "clean",
+			"command": "dotnet",
+			"type": "process",
+			"args": [
+				"clean",
+				"${workspaceFolder}/SlotConfigurationCartridge.csproj"
+			],
+			"group": "build",
+			"problemMatcher": "$msCompile"
+		}
+	]
+}

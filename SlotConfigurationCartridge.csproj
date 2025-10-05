@@ -1,0 +1,66 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <ModName>SlotConfigurationCartridge</ModName>
+        <AssemblyName>$(ModName)</AssemblyName>
+        <RootNamespace>$(ModName)</RootNamespace>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <!-- Change this to the path to your Stationeers Directory -->
+        <StationeersDir>C:\Program Files (x86)\Steam\steamapps\common\Stationeers</StationeersDir>
+        <StationeersModsDir>$(HOMEDRIVE)$(HOMEPATH)\Documents\My Games\Stationeers\mods</StationeersModsDir>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <TargetFramework>net46</TargetFramework>
+        <Configurations>Debug;Release</Configurations>
+    	<PlatformTarget>x64</PlatformTarget>
+        <OutputType>Library</OutputType>
+    </PropertyGroup>
+
+	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+   		<RemoveDir Directories="$(StationeersModsDir)/$(ModName)" />
+   		<MakeDir Directories="$(StationeersModsDir)/$(ModName);$(StationeersModsDir)/$(ModName)/About" />
+		<Copy SourceFiles="$(ProjectDir)About\About.xml;$(ProjectDir)About\Preview.png;$(ProjectDir)About\Thumb.png" DestinationFolder="$(StationeersModsDir)\$(ModName)\About" ContinueOnError="false" />
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(StationeersModsDir)/$(ModName)" ContinueOnError="false" />
+	</Target>
+
+    <Target Name="Archive" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+        <ZipDirectory SourceDirectory="$(StationeersModsDir)/$(ModName)" DestinationFile="$(ProjectDir)\$(ModName).zip" Overwrite="true" />
+   </Target>
+
+    <ItemGroup>
+        <Reference Include="0Harmony">
+            <HintPath>$(StationeersDir)/BepinEx/core/0Harmony.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="BepInEx">
+            <HintPath>$(StationeersDir)/BepinEx/core/BepInEx.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="BepInEx.Harmony">
+            <HintPath>$(StationeersDir)/BepinEx/core/BepInEx.Harmony.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(StationeersDir)/rocketstation_Data/Managed/Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="mscorlib">
+	        <HintPath>$(StationeersDir)/rocketstation_Data/Managed/mscorlib.dll</HintPath>
+	        <Private>False</Private>
+        </Reference>
+            <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(StationeersDir)/rocketstation_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine">
+            <HintPath>$(StationeersDir)/rocketstation_Data/Managed/UnityEngine.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="netstandard">
+            <HintPath>$(StationeersDir)/rocketstation_Data/Managed/netstandard.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+</Project>

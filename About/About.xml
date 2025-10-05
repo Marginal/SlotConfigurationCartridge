@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Slot Configuration Cartridge</Name>
+  <Author>Otis B.</Author>
+  <Version>1.1.0</Version>
+  <Description>
+      [h1]Slot Configuration Cartridge[/h1]
+      Adds Logic Slots to the output displayed on the Tablet or Advanced Tablet when using the Configuration cartridge.
+
+      Requires StationeersLaunchPad https://github.com/StationeersLaunchPad/StationeersLaunchPad
+      Doesn't affect saves.
+
+      Inspired by silentdeth's Slot Configuration Cartridge which no longer works on recent versions of Stationeers.
+ </Description>
+ <ChangeLog>
+    [h3]1.1.0:[/h3]
+    [list]
+    [*]Writable logic slot values are now shown in grey, and non-writable slots in green.
+    [/list]
+  </ChangeLog>
+  <WorkshopHandle>3578912665</WorkshopHandle>
+  <Tags>
+     <Tag>StationeersLaunchPad</Tag>
+     <Tag>Cartridge</Tag>
+     <Tag>Tablet</Tag>
+  </Tags>
+  <Dependencies />
+  <LoadBefore />
+  <LoadAfter />
+  <InGameDescription />
+</ModMetadata>

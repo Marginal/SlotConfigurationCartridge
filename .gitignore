@@ -1,0 +1,6 @@
+*.dll
+*.sln
+*.zip
+bin/
+obj/
+
