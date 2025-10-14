@@ -4,7 +4,7 @@
 
 This is a mod for the game [Stationeers](https://rocketwerkz.itch.io/stationeers). It adds Logic Slots to the output displayed on the Tablet or Advanced Tablet when using the Configuration cartridge.
 
-Requires a mod loader e.g. [StationeersLaunchPad](https://github.com/StationeersLaunchPad/StationeersLaunchPad).
+Requires [StationeersLaunchPad](https://github.com/StationeersLaunchPad/StationeersLaunchPad?tab=readme-ov-file#installation) with BepinEx.
 
 Install from Steam Workshop or unzip into `%HOME%/documents/my games/stationeers/mods`.
 

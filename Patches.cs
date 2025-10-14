@@ -15,10 +15,10 @@ namespace SlotConfigurationCartridge
             ref Device ____scannedDevice)
         {
             // Append device slot info to device info
-            SlotConfigurationCartridge.Log($"ReadLogicText postfix: Device {____scannedDevice?.name}");
+            SlotConfigurationCartridge.LogInfo($"ReadLogicText postfix: Device {____scannedDevice?.name}");
             if (____scannedDevice != null)
             {
-                SlotConfigurationCartridge.Log($"ReadLogicText postfix: Text {____outputText}");
+                SlotConfigurationCartridge.LogInfo($"ReadLogicText postfix: Text {____outputText}");
                 lock (____outputText)
                 {
                     StringBuilder stringBuilder = new StringBuilder();
@@ -40,7 +40,7 @@ namespace SlotConfigurationCartridge
                         }
                     }
                     ____outputText += stringBuilder.ToString();
-                    SlotConfigurationCartridge.Log($"ReadLogicText postfix: Final text {____outputText}");
+                    SlotConfigurationCartridge.LogInfo($"ReadLogicText postfix: Final text {____outputText}");
                 }
             }
         }

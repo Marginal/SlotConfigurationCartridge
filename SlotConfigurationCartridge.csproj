@@ -25,6 +25,10 @@
 		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(StationeersModsDir)/$(ModName)" ContinueOnError="false" />
 	</Target>
 
+	<Target Name="PostDebugBuild" AfterTargets="PostBuild" Condition="'$(Configuration)' == 'Debug'">
+ 		<Copy SourceFiles="$(TargetDir)$(TargetName).pdb" DestinationFolder="$(StationeersModsDir)/$(ModName)" ContinueOnError="true" Condition="Exists('$(TargetDir)$(TargetName).pdb')" />
+	</Target>
+
     <Target Name="Archive" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
         <ZipDirectory SourceDirectory="$(StationeersModsDir)/$(ModName)" DestinationFile="$(ProjectDir)\$(ModName).zip" Overwrite="true" />
    </Target>
