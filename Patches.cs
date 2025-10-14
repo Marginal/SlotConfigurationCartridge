@@ -10,17 +10,6 @@ namespace SlotConfigurationCartridge
     [HarmonyPatch(typeof(ConfigCartridge), "ReadLogicText")]
     class Patch
     {
-        /*
-        static void Prefix(ConfigCartridge __instance,
-            ref Device __state,
-            ref Device ____lastScannedDevice)
-        {
-            // Record last scanned device so in Postfix we can tell if its changed
-            __state = ____lastScannedDevice;
-            SlotConfigurationCartridge.Log($"ReadLogicText prefix: Device {__state?.name}");
-        }
-        */
-
         public static void Postfix(ConfigCartridge __instance,
             ref string ____outputText,
             ref Device ____scannedDevice)

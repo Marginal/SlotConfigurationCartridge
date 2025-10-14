@@ -6,11 +6,10 @@
   <Description>
       [h1]Slot Configuration Cartridge[/h1]
       Adds Logic Slots to the output displayed on the Tablet or Advanced Tablet when using the Configuration cartridge.
+      Requires a mod loader e.g. [url=https://github.com/StationeersLaunchPad/StationeersLaunchPad]StationeersLaunchPad[/url].
+      Doesn't affect save files so you can uninstall the mod without damaging your saves.
 
-      Requires StationeersLaunchPad https://github.com/StationeersLaunchPad/StationeersLaunchPad
-      Doesn't affect saves.
-
-      Inspired by silentdeth's Slot Configuration Cartridge which no longer works on recent versions of Stationeers.
+      [url=https://github.com/Marginal/SlotConfigurationCartridge]Source code[/url]. Inspired by silentdeth's Slot Configuration Cartridge which no longer works on recent versions of Stationeers.
  </Description>
  <ChangeLog>
     [h3]1.1.0:[/h3]
