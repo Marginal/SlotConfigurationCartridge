@@ -39,6 +39,17 @@ namespace SlotConfigurationCartridge
                             }
                         }
                     }
+
+                    if (____scannedDevice is IProxySlot)
+                    {
+                        var slot = ____scannedDevice.GetSlot(255);
+                        if (slot != null)
+                        {
+                            stringBuilder.AppendFormat("\n\n<color=yellow>Proxy slot 255 ... {0}</color>", slot.DisplayName);
+                            stringBuilder.Append("\n\n<color=grey>For more information check the targeted proxy device.</color>");
+                        }
+                    }
+
                     ____outputText += stringBuilder.ToString();
                     SlotConfigurationCartridge.LogInfo($"ReadLogicText postfix: Final text {____outputText}");
                 }
