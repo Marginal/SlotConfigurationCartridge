@@ -54,8 +54,12 @@
 	        <HintPath>$(StationeersDir)/rocketstation_Data/Managed/mscorlib.dll</HintPath>
 	        <Private>False</Private>
         </Reference>
-            <Reference Include="UnityEngine.CoreModule">
+        <Reference Include="UnityEngine.CoreModule">
             <HintPath>$(StationeersDir)/rocketstation_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.PhysicsModule">
+            <HintPath>$(StationeersDir)/rocketstation_Data/Managed/UnityEngine.PhysicsModule.dll</HintPath>
             <Private>False</Private>
         </Reference>
         <Reference Include="UnityEngine">
